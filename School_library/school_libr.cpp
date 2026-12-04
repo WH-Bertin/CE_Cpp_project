@@ -260,6 +260,8 @@ int main() {
     cout << "b1 != b2 ? " << (b1 != b2) << endl << endl;
 
     Date today(15, 11, 2026);
+    cout << "On : " <<today <<endl;
+    cout << endl;
 
     cout << "Alice checks out The Hobbit: "
          << (lib.checkOutBook(b1, alice, today) ? "OK" : "FAILED") << endl;
